@@ -1,0 +1,32 @@
+{
+  "short_name": "AutoLearn",
+  "name": "AutoLearn — AI/ML Personalized Learning PWA",
+  "description": "AI/ML-powered progressive web application for personalized online learning with responsible AI controls and offline study support.",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f1020",
+  "background_color": "#0f1020",
+  "categories": ["education", "productivity"]
+}
